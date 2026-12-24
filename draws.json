@@ -1,1 +1,1 @@
-{"app":"PBDRAW","payload":"{\"v\":3,\"issued\":\"2026-12-24T21:24:37.337Z\",\"draws\":[],\"allowed\":[\"8020F683B5\"]}","sig":"qPEP9peWd1C08jZ9PDU00M4h4XD6ZGi28LneXYCB7Y0gKOI7k5QCWJRJa2Y4HussW2BD/rj7cmtTdO43x/k2tw=="}
+{"app":"PBDRAW","payload":"{\"v\":3,\"issued\":\"2026-12-24T21:25:04.131Z\",\"draws\":[{\"bond\":\"GLT-1\",\"sno\":\"23\",\"date\":\"2027-01-02\",\"city\":\"\",\"qty\":1,\"p2\":5}],\"allowed\":[\"8020F683B5\"]}","sig":"pn4ucFTr5IsMpR9X9akl+6uDTF43g4ENfQkBqh21TtQFU9k1OujzhwtknlgxAOD6eY7r0UeaANEM5CiMyggEBw=="}
